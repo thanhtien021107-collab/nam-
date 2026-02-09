@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoàng Hải Nam | 12D5 - Badminton & Social Studies</title>
+    <style>
+        :root {
+            --primary: #00cec9;
+            --secondary: #0984e3;
+            --dark: #2d3436;
+            --light: #dfe6e9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f2f5;
+            color: var(--dark);
+        }
+
+        /* Hiệu ứng Header Động */
+        .hero-banner {
+            background: linear-gradient(135deg, #2d3436 0%, #0984e3 100%);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Hiệu ứng quả cầu lông bay lướt qua */
+        .shuttlecock {
+            position: absolute;
+            font-size: 40px;
+            animation: fly 6s linear infinite;
+            opacity: 0.2;
+        }
+
+        @keyframes fly {
+            0% { left: -10%; top: 20%; transform: rotate(0deg); }
+            100% { left: 110%; top: 80%; transform: rotate(360deg); }
+        }
+
+        /* Container chính dùng Bảng để chia khung */
+        .main-table {
+            width: 95%;
+            max-width: 1200px;
+            margin: -30px auto 30px auto;
+            background: white;
+            border-collapse: separate;
+            border-spacing: 15px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .content-box {
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 15px;
+            padding: 20px;
+            vertical-align: top;
+            transition: 0.3s;
+        }
+
+        .content-box:hover {
+            box-shadow: 0 5px 15px rgba(0,206,201,0.2);
+            border-color: var(--primary);
+        }
+
+        /* Title Styling */
+        .title {
+            border-left: 5px solid var(--primary);
+            padding-left: 10px;
+            color: var(--secondary);
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        /* Table Thời khóa biểu */
+        .tkb-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .tkb-table th {
+            background: var(--secondary);
+            color: white;
+            padding: 12px;
+        }
+
+        .tkb-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .tkb-table tr:nth-child(even) { background: #f9f9f9; }
+
+        /* Form Styling */
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        .btn-send {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+        }
+
+        .btn-send:hover { background: var(--secondary); }
+
+        /* Hiệu ứng Badge cho Sở thích */
+        .hobby-tag {
+            display: inline-block;
+            background: #e1f5fe;
+            color: #0288d1;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        /* Lời ngỏ đặc biệt */
+        .intro-text {
+            line-height: 1.8;
+            font-style: italic;
+            color: #636e72;
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero-banner">
+    <div class="shuttlecock">🏸</div>
+    <h1>HOÀNG HẢI NAM - 12D5</h1>
+    <p>⚡ Đam mê Cầu lông | 📚 Chinh phục Khối Xã hội | 🚀 Khát vọng vươn xa</p>
+</div>
+
+<table class="main-table">
+    <tr>
+        <td class="content-box" width="60%">
+            <h2 class="title">🎯 Lời Ngỏ Tâm Huyết</h2>
+            <p class="intro-text">
+                "Chào bạn! Tôi là Hải Nam. Đối với tôi, cuộc đời cũng giống như một trận cầu lông: bạn không thể biết quả cầu tiếp theo sẽ rơi xuống đâu, nhưng bạn luôn phải ở trong tư thế sẵn sàng đón nhận và đánh trả bằng tất cả sức mạnh. Năm lớp 12 là set đấu quan trọng nhất của tuổi thanh xuân, và tôi đang dồn toàn lực để giành chiến thắng!"
+            </p>
+        </td>
+        <td class="content-box" width="40%">
+            <h2 class="title">🏸 Sở Thích & Đam Mê</h2>
+            <div class="hobby-tag">Đập cầu (Smash)</div>
+            <div class="hobby-tag">Đọc sách Lịch sử</div>
+            <div class="hobby-tag">Viết Blog Xã hội</div>
+            <div class="hobby-tag">Du lịch trải nghiệm</div>
+            <div class="hobby-tag">Nghe nhạc Lofi</div>
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2" class="content-box">
+            <h2 class="title">📅 Thời Khóa Biểu Ôn Thi Lớp 12</h2>
+            <table class="tkb-table">
+                <tr>
+                    <th>Tiết</th>
+                    <th>Thứ 2 - 4 - 6</th>
+                    <th>Thứ 3 - 5 - 7</th>
+                    <th>Chủ Nhật</th>
+                </tr>
+                <tr>
+                    <td>Sáng</td>
+                    <td>Học trên trường (Văn, Anh, Sử)</td>
+                    <td>Học trên trường (Địa, GDCD, Toán)</td>
+                    <td>Giao lưu Cầu lông CLB</td>
+                </tr>
+                <tr>
+                    <td>Chiều</td>
+                    <td>Luyện đề đọc hiểu & Nghị luận</td>
+                    <td>Hệ thống hóa sơ đồ tư duy Sử - Địa</td>
+                    <td>Nghỉ ngơi / Xem phim tư liệu</td>
+                </tr>
+                <tr>
+                    <td>Tối</td>
+                    <td>Tiếng Anh giao tiếp & Ngữ pháp</td>
+                    <td>Tự học nâng cao khối C00/D01</td>
+                    <td>Lên kế hoạch mục tiêu tuần mới</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="content-box">
+            <h2 class="title">📩 Kết Nối Cùng Nam</h2>
+            <form class="contact-form">
+                <table width="100%">
+                    <tr>
+                        <td>Họ tên:</td>
+                        <td><input type="text" placeholder="Tên của bạn..."></td>
+                    </tr>
+                    <tr>
+                        <td>Email:</td>
+                        <td><input type="email" placeholder="email@example.com"></td>
+                    </tr>
+                    <tr>
+                        <td>Lời nhắn:</td>
+                        <td><textarea rows="3" placeholder="Gửi thông điệp đến mình..."></textarea></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"><button type="button" class="btn-send">GỬI THÔNG TIN</button></td>
+                    </tr>
+                </table>
+            </form>
+        </td>
+        <td class="content-box" style="background: var(--light);">
+            <h2 class="title">✨ Lời Chúc Sáng Tạo</h2>
+            <p style="font-weight: bold; color: var(--secondary);">
+                "Chúc các sĩ tử 12D5 nói riêng và khối 12 nói chung:<br><br>
+                Sức khỏe bền bỉ như vận động viên chuyên nghiệp, tinh thần tỉnh táo như một học giả và may mắn luôn mỉm cười trong từng trang giấy thi. Hãy nhớ: 'Cầu có thể rơi, nhưng ý chí không bao giờ được chạm đất!'"
+            </p>
+        </td>
+    </tr>
+</table>
+
+<div style="text-align: center; padding: 20px; color: #95a5a6; font-size: 14px;">
+    Thiết kế bởi <strong>Hoàng Hải Nam 12D5</strong> © 2026 - Bản quyền thuộc về niềm đam mê thể thao.
+</div>
+
+</body>
+</html>
